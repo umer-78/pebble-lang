@@ -19,7 +19,7 @@ $ pebble run examples/closures.pb
 [3, 3, 3]
 ```
 
-- **217 tests**, Python 3.10–3.12, standard library only
+- **217 tests**, Python 3.11–3.14, standard library only
 - Four stages you can look at separately: `pebble tokens`, `pebble ast`,
   `pebble run --no-resolve`, `pebble run`
 - The two hard parts of scoping — closure capture and per-iteration bindings —
